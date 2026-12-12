@@ -1,0 +1,8 @@
+# Only these distribution documents belong in Git.
+/*
+!/.gitignore
+!/README.md
+!/FIRST-RUN.md
+!/RELEASE-NOTES.md
+!/THIRD-PARTY.md
+!/SHA256SUMS.txt
