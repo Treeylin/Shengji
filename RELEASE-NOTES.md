@@ -1,5 +1,7 @@
 # 声迹 1.0.0（58）轻量版 · 内部预发布
 
+[一分钟演示视频（MP4，约 24 MB）](https://github.com/Treeylin/Shengji/releases/download/v1.0.0-build.58/Shengji-1min.mp4) · [产品介绍与使用指南](https://github.com/Treeylin/Shengji/blob/main/GUIDE.md) · [首次安装](https://github.com/Treeylin/Shengji/blob/main/FIRST-RUN.md)
+
 适用于 Apple 芯片 Mac，需 macOS 26 或更高版本。请在本页 Assets 下载 DMG 和 SHA256SUMS.txt，安装前先读仓库中的 FIRST-RUN.md。
 
 - 开会时截图、标记重点、写个人笔记。会后按时间回到对应的讨论。

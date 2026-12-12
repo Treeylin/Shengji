@@ -2,6 +2,8 @@
 
 开会时用悬浮条截下正在讲解的页面，或写一句自己的想法。会后点截图或笔记旁的时间，就能回听当时的解释。声迹还能区分说话人、生成逐字稿，并整理结论与待办。
 
+[一分钟演示视频（MP4，约 24 MB）](https://github.com/Treeylin/Shengji/releases/download/v1.0.0-build.58/Shengji-1min.mp4) · [产品介绍与使用指南](GUIDE.md) · [下载安装包](https://github.com/Treeylin/Shengji/releases/tag/v1.0.0-build.58)
+
 **内部试用版 1.0.0（58）** · Apple 芯片 Mac · macOS 26 或更高版本 · 约 308 MB
 
 [安装与首次使用](FIRST-RUN.md) · [本版变化](RELEASE-NOTES.md) · [校验值](SHA256SUMS.txt) · [第三方组件](THIRD-PARTY.md)
