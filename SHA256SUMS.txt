@@ -1,1 +1,1 @@
-50966486f295557af55c61bb4f00c1d6b41f011a5bcae2206fbc17e1e32cd6ba  Shengji-1.0.0-build58-macOS-arm64.dmg
+0705482a05f1651da8ce90883ddb14a55c67106da612a341942446c42f0b45ca  Shengji-1.0.0-build59-macOS-arm64.dmg

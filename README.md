@@ -2,17 +2,15 @@
 
 开会时用悬浮条截下正在讲解的页面，或写一句自己的想法。会后点截图或笔记旁的时间，就能回听当时的解释。声迹还能区分说话人、生成逐字稿，并整理结论与待办。
 
-[一分钟演示视频（MP4，约 24 MB）](https://github.com/Treeylin/Shengji/releases/download/v1.0.0-build.58/Shengji-1min.mp4) · [产品介绍与使用指南](GUIDE.md) · [下载安装包](https://github.com/Treeylin/Shengji/releases/tag/v1.0.0-build.58)
+**1.0.0（59）公开测试版** · Apple 芯片 Mac · macOS 26 或更高版本
 
-**内部试用版 1.0.0（58）** · Apple 芯片 Mac · macOS 26 或更高版本 · 约 308 MB
+[下载 Mac 安装包（约 308 MB）](https://github.com/Treeylin/Shengji/releases/download/v1.0.0-build.59/Shengji-1.0.0-build59-macOS-arm64.dmg) · [下载校验单](https://github.com/Treeylin/Shengji/releases/download/v1.0.0-build.59/SHA256SUMS.txt) · [发布页](https://github.com/Treeylin/Shengji/releases/tag/v1.0.0-build.59)
 
-[安装与首次使用](FIRST-RUN.md) · [本版变化](RELEASE-NOTES.md) · [校验值](SHA256SUMS.txt) · [第三方组件](THIRD-PARTY.md)
+[一分钟演示视频（MP4，约 24 MB）](https://github.com/Treeylin/Shengji/releases/download/v1.0.0-build.59/Shengji-1min.mp4) · [产品介绍与使用指南](GUIDE.md) · [安装与首次使用](FIRST-RUN.md) · [第三方组件](THIRD-PARTY.md)
 
-## 在哪里下载
+## 安装前请确认
 
-进入本仓库的 **Releases**，找到标签 `v1.0.0-build.58`，在 **Assets** 下下载 `Shengji-1.0.0-build58-macOS-arm64.dmg` 和 `SHA256SUMS.txt`。GitHub 自动生成的 Source code 压缩包只含分发文档。
-
-本版只有本地签名，未经 Apple 公证。公司管理的电脑可能不允许安装。先阅读[安装指南](FIRST-RUN.md)，确认符合设备政策再使用。
+本版使用本地签名，未经 Apple 公证。macOS 可能阻止首次启动，受管设备请先确认安装政策。下载后请按[安装指南](FIRST-RUN.md)校验文件。升级前请保存录音、备份重要资料并退出旧版。
 
 ## 开始使用
 
