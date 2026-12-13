@@ -1,6 +1,6 @@
 # 声迹 1.0.0（59）｜公开测试版
 
-[一分钟演示视频（MP4，约 24 MB）](https://github.com/Treeylin/Shengji/releases/download/v1.0.0-build.59/Shengji-1min.mp4) · [产品指南](https://github.com/Treeylin/Shengji/blob/main/GUIDE.md) · [安装与首次使用](https://github.com/Treeylin/Shengji/blob/main/FIRST-RUN.md)
+[演示视频（1 分 18 秒，MP4，约 30 MB）](https://github.com/Treeylin/Shengji/releases/download/v1.0.0-build.59/Shengji-demo.mp4) · [产品指南](https://github.com/Treeylin/Shengji/blob/main/GUIDE.md) · [安装与首次使用](https://github.com/Treeylin/Shengji/blob/main/FIRST-RUN.md)
 
 适用于 Apple 芯片的 Mac，需 macOS 26 或更高版本。请下载 DMG 和校验单，安装前阅读《安装与首次使用》。
 
