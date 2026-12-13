@@ -4,7 +4,7 @@
 
 开会时，上一页才截完图，讲解已经翻到下一页。散会后，只有图片和一个长录音，很难找回当时说的话。声迹把录音、截图、重点和你的笔记排在同一条时间线上。你可以继续听和提问，会后再看结论，点时间回听原话。
 
-[演示视频（1 分 18 秒，MP4，约 30 MB）](https://github.com/Treeylin/Shengji/releases/download/v1.0.0-build.59/Shengji-demo.mp4) · [下载声迹](https://github.com/Treeylin/Shengji/releases/tag/v1.0.0-build.59)
+演示视频可在[仓库主页](https://github.com/Treeylin/Shengji)直接播放 · [下载声迹](https://github.com/Treeylin/Shengji/releases/tag/v1.0.0-build.59)
 
 ## 哪些场合值得试
 

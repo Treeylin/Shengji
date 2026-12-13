@@ -8,15 +8,9 @@
 
 <p align="center"><sub>Mac 上的会议录音与纪要 · 公开测试版 1.0.0（59） · macOS 26 或更高版本</sub></p>
 
-<p align="center">
-  <a href="https://github.com/Treeylin/Shengji/releases/download/v1.0.0-build.59/Shengji-demo.mp4" title="观看声迹演示视频">
-    <img src="assets/demo-poster.webp" alt="声迹演示视频封面：点截图旁的时间，听听原话。" width="100%" />
-  </a>
-</p>
+https://github.com/user-attachments/assets/a18fd0c3-27b5-4141-83d3-1841429d9785
 
-<p align="center">
-  <a href="https://github.com/Treeylin/Shengji/releases/download/v1.0.0-build.59/Shengji-demo.mp4">▶ 观看演示视频</a>　1 分 18 秒，约 30 MB
-</p>
+<p align="center"><sub>演示视频 · 1 分 18 秒 · 点播放直接观看</sub></p>
 
 开会时用悬浮条截下正在讲解的页面，或者写一句自己的想法。会后点截图或笔记旁的时间，就能回听当时的解释。声迹会区分说话人、生成逐字稿，并整理结论与待办。
 
@@ -125,15 +119,14 @@ Obsidian 归档与 MCP 接入均可选。MCP 只读配置仍允许读取资料�
 可以。在「归档与集成」选定 Obsidian 文件夹后，逐字稿和纪要会存成 Markdown；也可以在「模型与扩展」里复制 MCP 配置，粘贴到支持本机 stdio MCP 的客户端。先选只读，按需要再授予读写权限。
 </details>
 
-## 文档
+## 文档与发布
 
 | 文档 | 内容 |
 | --- | --- |
 | [产品介绍与使用指南](GUIDE.md) | 适用场合、完整流程、模板与集成 |
 | [安装与首次使用](FIRST-RUN.md) | 下载、校验、首次启动与模型选择 |
-| [本版说明](RELEASE-NOTES.md) | 1.0.0（59）的变化与已知限制 |
 | [第三方组件](THIRD-PARTY.md) | 随包分发的开源组件与署名 |
-| [校验值](SHA256SUMS.txt) | 安装包的 SHA256 |
+| [发布页](https://github.com/Treeylin/Shengji/releases/tag/v1.0.0-build.59) | 本版说明、安装包与校验单 |
 
 ## 反馈
 

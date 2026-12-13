@@ -1,9 +1,8 @@
-# Only these distribution documents belong in Git.
+# This public repo carries distribution documents and README images only.
 /*
 !/.gitignore
 !/README.md
 !/FIRST-RUN.md
-!/RELEASE-NOTES.md
-!/THIRD-PARTY.md
-!/SHA256SUMS.txt
 !/GUIDE.md
+!/THIRD-PARTY.md
+!/assets
